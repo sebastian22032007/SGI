@@ -1,0 +1,26 @@
+# Entorno virtual
+venv/
+env/
+.env/
+ENV/
+
+# Python / Caché
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local (evita sobreescribir datos de otros o subir datos de prueba)
+*.sqlite3
+db.sqlite3
+
+# Archivos estáticos o multimedia generados localmente
+/media/
+staticfiles/
+
+# Claves secretas y variables de entorno
+.env
+local_settings.py
+
+# Carpetas del editor / IDE
+.vscode/
+.idea/
