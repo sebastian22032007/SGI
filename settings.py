@@ -37,6 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'App_Provedores',
+    'App_Productos',
 ]
 
 MIDDLEWARE = [
@@ -54,7 +56,9 @@ ROOT_URLCONF = 'pr_sgi.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': ['App_Productos/templates/app_productos',
+                'App_Provedores/templates/app_provedores',
+                ],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
